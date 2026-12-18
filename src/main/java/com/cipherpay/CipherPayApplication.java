@@ -18,3 +18,4 @@ public class CipherPayApplication {
         SpringApplication.run(CipherPayApplication.class, args);
     }
 }
+

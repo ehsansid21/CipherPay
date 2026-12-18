@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: cipherpay
+    runtime: docker
+    plan: free
